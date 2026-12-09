@@ -1,14 +1,12 @@
 name: Backend application build and test
 on:
-  push:
-    branches:
-      - main
-
+  withworkflow_dispatch:
+    
 jobs:
   build-and-test-job:
     runs-on: ubuntu-latest
     steps:
-      - name: build panna porom
+      - name: build panna porom guys
         run: mvn clean install -DskipTests=true
-      - name: test panna poren 
+      - name: test panna poren guys
         run: mvn test
