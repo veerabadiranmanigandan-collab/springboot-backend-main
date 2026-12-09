@@ -1,4 +1,4 @@
-yaml
+@'
 name: Backend application build and test
 
 on:
@@ -26,3 +26,4 @@ jobs:
 
       - name: test panna poren
         run: mvn test
+'@ | Set-Content -Path .github/workflows/build-and-test.yml -Encoding UTF8
