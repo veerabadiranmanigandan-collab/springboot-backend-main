@@ -8,5 +8,5 @@ jobs:
     steps:
       - name: build panna porom
         uses: mvn clean install -DskipTests=true
-      - name: test panna porom
+      - name: test panna poren 
         uses: mvn test
