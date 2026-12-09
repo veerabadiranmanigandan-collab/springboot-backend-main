@@ -1,12 +1,28 @@
+yaml
 name: Backend application build and test
+
 on:
-  withworkflow_dispatch:
-    
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
 jobs:
   build-and-test-job:
     runs-on: ubuntu-latest
     steps:
-      - name: build panna porom guys
+      - name: Checkout repository code
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          java-version: '17'
+          distribution: 'temurin'
+          cache: maven
+
+      - name: build panna porom
         run: mvn clean install -DskipTests=true
-      - name: test panna poren guys
+
+      - name: test panna poren
         run: mvn test
