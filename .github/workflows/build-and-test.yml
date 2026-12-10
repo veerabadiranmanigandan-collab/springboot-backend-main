@@ -12,5 +12,8 @@ jobs:
     steps:
       - name: code checkout panna porom
         uses: actions/checkout@v7
-      - name: Code irukudha?
-        run: ls
+      - name: build panna porom
+        run: mvn clean install -DskipTests=true
+
+      - name: test panna poren
+        run: mvn test
