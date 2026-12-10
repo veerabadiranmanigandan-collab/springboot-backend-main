@@ -12,6 +12,11 @@ jobs:
     steps:
       - name: code checkout panna porom
         uses: actions/checkout@v7
+      - name: Set up JDK 21
+        uses: actions/setup-java@v3
+        with:
+          java-version: 21
+          distribution: temurin
       - name: Java Irukiya?
         run: java --version
 
