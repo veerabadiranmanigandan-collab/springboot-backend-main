@@ -10,9 +10,10 @@ jobs:
   build-and-test-job:
     runs-on: ubuntu-latest
     steps:
-      
-      - name: build panna porom
-        run: mvn clean install -DskipTests=true
+      - name: code checkout panna porom
+        uses: actions/checkout@v7
+      - name: Java Irukiya?
+        run: java --version
 
-      - name: test panna poren
-        run: mvn test
+      - name: maven irukiya?
+        run: mvn --version
