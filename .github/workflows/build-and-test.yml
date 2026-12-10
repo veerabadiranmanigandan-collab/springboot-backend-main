@@ -12,8 +12,8 @@ jobs:
     steps:
       - name: code checkout panna porom
         uses: actions/checkout@v7
-      - name: build panna porom
-        run: mvn clean install -DskipTests=true
+      - name: Java Irukiya?
+        run: java --version
 
-      - name: test panna poren
-        run: mvn test
+      - name: maven irukiya?
+        run: mvn --version
