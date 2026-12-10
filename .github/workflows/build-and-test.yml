@@ -15,4 +15,3 @@ jobs:
 
       - name: test panna poren
         run: mvn test
-        run-name: Test Results
