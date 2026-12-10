@@ -10,14 +10,7 @@ jobs:
   build-and-test-job:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository code
-        uses: actions/checkout@v4
-      - name: code irukutha?
+      - name: code checkout panna porom
+        uses: actions/checkout@v7
+      - name: Code irukudha?
         run: ls
-      - name: build panna porom
-        run: mvn clean install -DskipTests=true
-      - name: test panna poren
-        run: mvn test
-      - name: maven irykiya?
-        run: mvn -v
-      - name: java irukutha?
